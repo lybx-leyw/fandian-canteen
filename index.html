@@ -36,7 +36,10 @@
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.filter{font-weight:700;font-size:.875rem;border:1px solid var(--line);padding:7px 14px;border-radius:7px;background:#fff;white-space:nowrap}.filter:hover{border-color:var(--green)}.filter[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
   .dishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;display:flex;flex-direction:column}.photo{aspect-ratio:1.5;background:var(--dish-image) center / cover no-repeat;background-color:#d5d2bc}.dish-body{display:flex;flex-direction:column;flex:1;padding:12px 13px}.dish-body h3{font-size:1rem;line-height:1.4}.dish-body p{font-size:.82rem;color:var(--muted);margin:5px 0 12px}.dish-foot{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:auto}.price{font-size:1.12rem;font-weight:850;color:var(--green);white-space:nowrap}.stepper{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:750}.step{display:grid;place-items:center;width:30px;height:30px;line-height:1;font-size:1.23rem;border:0;border-radius:7px;background:var(--green);color:#fff}.step:hover{background:#326a50}.step.minus{background:#eef3eb;color:var(--green)}.step.minus:hover{background:#dde9da}
   .cart{position:sticky;top:20px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px}.cart h2{font-size:1.2rem;display:flex;align-items:center;gap:9px}.cart-count{font-size:.8rem;background:#eaf1e6;color:var(--green);padding:1px 8px;border-radius:20px}.cart-lines{margin:13px 0 14px;border-bottom:1px solid var(--line);padding-bottom:14px}.cart-empty{padding:15px 4px;text-align:center;color:var(--muted);font-size:.88rem}.cart-empty b{display:block;margin-bottom:4px;color:var(--ink)}.line{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:6px 0;font-size:.875rem}.line small{display:block;color:var(--muted)}
-  label{display:block;font-size:.88rem;font-weight:750;margin-bottom:7px}.select-wrap{position:relative}.select-wrap::after{content:'';position:absolute;pointer-events:none;right:16px;top:15px;border-right:2px solid var(--green);border-bottom:2px solid var(--green);width:7px;height:7px;transform:rotate(45deg)}select{appearance:none;background:#f8faf6;border:1px solid var(--line);border-radius:8px;width:100%;padding:9px 32px 9px 10px;font-size:.875rem}.total{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px;font-weight:750}.total strong{font-size:1.38rem;color:var(--green)}
+  label,legend{display:block;font-size:.88rem;font-weight:750;margin-bottom:7px}.select-wrap{position:relative}.select-wrap::after{content:'';position:absolute;pointer-events:none;right:16px;top:15px;border-right:2px solid var(--green);border-bottom:2px solid var(--green);width:7px;height:7px;transform:rotate(45deg)}select{appearance:none;background:#f8faf6;border:1px solid var(--line);border-radius:8px;width:100%;padding:9px 32px 9px 10px;font-size:.875rem}.total{display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px;font-weight:750}.total strong{font-size:1.38rem;color:var(--green)}
+  .booking-group{border:0;margin:0 0 14px;padding:0;min-inline-size:0}.booking-group legend{padding:0}.choice-row,.booking-time{display:grid;grid-template-columns:1fr 1fr;gap:8px}.choice-row label{margin:0;cursor:pointer}.choice-row span{display:block;text-align:center;background:#f8faf6;border:1px solid var(--line);border-radius:8px;padding:8px 10px}.choice-row input:checked + span{background:#eaf1e6;border-color:var(--green);color:var(--green)}.choice-row input:focus-visible + span{outline:3px solid #9a6a16;outline-offset:2px}.booking-time{margin-bottom:14px}.booking-time select{padding-right:23px}.booking-time .select-wrap::after{right:11px}
+  .seat-picker{margin-top:6px;padding:12px;background:#f8faf6;border:1px solid var(--line);border-radius:8px}.seat-picker legend{margin:0}.seat-status{font-size:.875rem;color:var(--muted);margin:0}.seat-status.error{color:#a13d26}.seat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}.seat{border:1px solid #aebfae;border-radius:6px;background:#fff;padding:8px 3px;font-size:.875rem;font-weight:700}.seat:hover:not(:disabled){border-color:var(--green)}.seat[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.seat:disabled{background:#e9eee6;border-color:var(--line);color:#69776a;text-decoration:line-through}
+  @media(max-height:850px){.cart{position:static}}
   .primary{border:0;border-radius:8px;background:var(--green);color:white;font-weight:800;width:100%;padding:10px 16px}.primary:hover{background:#326a50}.primary:disabled{background:#e9eee6;color:#516354}.caption{margin-top:8px;color:var(--muted);text-align:center;font-size:.8rem}.mobile-cart{display:none}
   footer{border-top:1px solid var(--line);margin-top:35px;padding:17px 0 25px;font-size:.82rem;color:var(--muted)}
   dialog{width:min(440px,calc(100% - 32px));max-height:85vh;overflow:auto;border:1px solid var(--line);border-radius:16px;color:var(--ink);padding:22px;box-shadow:0 16px 60px #12291f40}dialog::backdrop{background:#10271d99}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.dialog-head h2{font-size:1.32rem}.receipt{background:#f0f4eb;border-radius:9px;padding:12px 14px;margin:10px 0;overflow-wrap:anywhere}.receipt b{display:block;color:var(--green);font-size:1.03rem}.receipt p{font-size:.875rem;margin-top:3px}.receipt small{color:var(--muted)}.order-code{font-family:system-ui,sans-serif;font-size:2rem;font-weight:900;letter-spacing:.12em;color:var(--green)}.visually-hidden{width:1px;height:1px;overflow:hidden;position:absolute;clip-path:inset(50%);white-space:nowrap}
@@ -50,7 +53,7 @@
 <main class="wrap" id="top">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-photo" aria-hidden="true"></div>
-    <div class="hero-copy"><div class="hero-label">食堂预点餐</div><h1 id="hero-title">先点餐，<br><span>到点取。</span></h1><p>在线选餐，预约时段，到窗口自取。</p><a class="hero-link" href="#menu">浏览菜单</a></div>
+    <div class="hero-copy"><div class="hero-label">食堂预点餐</div><h1 id="hero-title">先点餐，<br><span>到点取。</span></h1><p>在线选餐，可预约堂食座位或到窗口打包。</p><a class="hero-link" href="#menu">浏览菜单</a></div>
   </section>
   <div class="pickup-info"><span><b>自取地点</b> 一楼预订取餐窗口</span><span><b>午餐时段</b> 11:30–13:00</span></div>
   <div class="layout">
@@ -63,8 +66,22 @@
       <h2 id="cart-title">我的餐篮 <span class="cart-count" id="cart-count">0 份</span></h2>
       <div id="cart-lines" class="cart-lines"></div>
       <form id="checkout">
-        <label for="slot">取餐时段</label>
-        <div class="select-wrap"><select id="slot" required><option value="" disabled selected>请选择取餐时段</option><option>11:30–11:50</option><option>11:50–12:10</option><option>12:10–12:30</option><option>12:30–13:00</option></select></div>
+        <fieldset class="booking-group">
+          <legend>用餐方式</legend>
+          <div class="choice-row">
+            <label><input class="visually-hidden" type="radio" name="meal-mode" value="dine-in" id="dine-in"><span>堂食</span></label>
+            <label><input class="visually-hidden" type="radio" name="meal-mode" value="takeaway" checked><span>打包</span></label>
+          </div>
+        </fieldset>
+        <div class="booking-time">
+          <div><label for="booking-date">预约日期</label><div class="select-wrap"><select id="booking-date" required></select></div></div>
+          <div><label for="slot" id="slot-label">取餐时段</label><div class="select-wrap"><select id="slot" required><option value="" disabled selected>请选择</option><option>11:30–11:50</option><option>11:50–12:10</option><option>12:10–12:30</option><option>12:30–13:00</option></select></div></div>
+        </div>
+        <fieldset class="booking-group seat-picker" id="seat-picker" hidden>
+          <legend>选择座位</legend>
+          <p class="seat-status" id="seat-status" role="status"></p>
+          <div class="seat-grid" id="seat-grid" hidden></div>
+        </fieldset>
         <div class="total"><span>合计</span><strong id="total">¥0.00</strong></div>
         <button class="primary" id="submit" type="submit" disabled>提交预订单</button>
         <p class="caption">演示下单 · 无需付款</p>
@@ -74,7 +91,7 @@
   <a class="mobile-cart" id="mobile-cart" href="#cart" hidden>查看餐篮</a>
   <div id="status" class="visually-hidden" role="status"></div>
 </main>
-<footer><div class="wrap">饭点食堂 · 菜单和订单均为演示数据，订单仅保存在当前浏览器。</div></footer>
+<footer><div class="wrap">饭点食堂 · 订单和座位预约均为演示，仅保存在当前浏览器。</div></footer>
 <dialog id="order-dialog" aria-labelledby="dialog-title">
   <div class="dialog-head"><h2 id="dialog-title">我的订单</h2><form method="dialog"><button class="close">关闭</button></form></div>
   <div id="order-details"></div>
@@ -89,29 +106,89 @@
     { name:'冰镇酸梅汤', category:'饮品', price:5, description:'乌梅与山楂熬煮，冰镇供应。' }
   ];
   const categories = ['全部', '主食套餐', '时令小炒', '饮品'];
+  const seats = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4', 'C1', 'C2', 'C3', 'C4'];
   const key = 'fandian-canteen-v1';
+  const draftKey = `${key}-draft`;
   const get = id => document.getElementById(id);
   const money = value => `¥${value.toFixed(2)}`;
-  let saved = {};
-  try { saved = JSON.parse(localStorage.getItem(key)) || {}; } catch { /* Storage may be unavailable. */ }
+  function readSaved(storageKey) {
+    try { return JSON.parse(localStorage.getItem(storageKey)); } catch { return null; }
+  }
+  function readOrders(savedOrders) {
+    return Array.isArray(savedOrders) ? savedOrders.filter(order =>
+      order && /^FD-\d{4,}$/.test(order.code) && typeof order.slot === 'string' && Number.isFinite(order.total) &&
+      Array.isArray(order.quantity) && order.quantity.length === dishes.length && order.quantity.every(Number.isSafeInteger)
+    ) : [];
+  }
+  const previous = readSaved(key) || {};
+  const saved = readSaved(draftKey) || previous;
   let quantity = dishes.map((_, index) => {
     const count = saved.quantity?.[index];
     return Number.isSafeInteger(count) && count > 0 ? Math.min(count, 99) : 0;
   });
-  let orders = Array.isArray(saved.orders) ? saved.orders.filter(order =>
-    order && /^FD-\d{4,}$/.test(order.code) && typeof order.slot === 'string' && Number.isFinite(order.total) &&
-    Array.isArray(order.quantity) && order.quantity.length === dishes.length && order.quantity.every(Number.isSafeInteger)
-  ) : [];
+  let orders = readOrders(previous.orders);
   let category = '全部';
   const cartTotal = () => dishes.reduce((sum, dish, index) => sum + dish.price * quantity[index], 0);
   const cartCount = () => quantity.reduce((sum, count) => sum + count, 0);
   const pickup = get('slot');
+  const bookingDate = get('booking-date');
+  const dineIn = get('dine-in');
+  const seatGrid = get('seat-grid');
+  const seatStatus = get('seat-status');
+  const selectedSeats = new Set();
+  const dateFormat = new Intl.DateTimeFormat('en-CA', { timeZone:'Asia/Shanghai', year:'numeric', month:'2-digit', day:'2-digit' });
+  const now = Date.now();
+  for (const [offset, label] of ['今天', '明天'].entries()) {
+    const date = dateFormat.format(new Date(now + offset * 86400000));
+    bookingDate.add(new Option(`${label} ${date.slice(5).replace('-', '/')}`, date));
+  }
+  if (Array.from(bookingDate.options).some(option => option.value === saved.date)) bookingDate.value = saved.date;
   if (Array.from(pickup.options).some(option => option.value === saved.slot)) pickup.value = saved.slot;
+  if (saved.mode === 'dine-in') dineIn.checked = true;
+  if (dineIn.checked && saved.date === bookingDate.value && pickup.value && Array.isArray(saved.seats)) {
+    seats.filter(seat => saved.seats.includes(seat)).forEach(seat => selectedSeats.add(seat));
+  }
+  seatGrid.innerHTML = seats.map(seat => `<button class="seat" type="button" data-seat="${seat}" aria-pressed="false">${seat}</button>`).join('');
 
-  function save() {
+  function updateSavedOrders() {
+    const latest = readSaved(key);
+    if (latest) orders = readOrders(latest.orders);
+  }
+
+  function save(orderPlaced = false) {
     try {
-      localStorage.setItem(key, JSON.stringify({ quantity, orders, slot:pickup.value }));
+      if (orderPlaced) localStorage.setItem(key, JSON.stringify({ orders }));
+      localStorage.setItem(draftKey, JSON.stringify({
+        quantity, slot:pickup.value, date:bookingDate.value,
+        mode:dineIn.checked ? 'dine-in' : 'takeaway', seats:[...selectedSeats]
+      }));
     } catch { /* The current page remains usable without storage. */ }
+  }
+
+  function reservedSeats() {
+    return new Set(orders.flatMap(order =>
+      order.mode === 'dine-in' && order.date === bookingDate.value && order.slot === pickup.value && Array.isArray(order.seats)
+        ? order.seats.filter(seat => seats.includes(seat)) : []
+    ));
+  }
+
+  function renderBooking(message = '') {
+    const reserved = reservedSeats();
+    for (const seat of reserved) selectedSeats.delete(seat);
+    get('seat-picker').hidden = !dineIn.checked;
+    get('slot-label').textContent = dineIn.checked ? '堂食时段' : '取餐时段';
+    seatGrid.hidden = !pickup.value;
+    for (const button of seatGrid.children) {
+      const { seat } = button.dataset;
+      button.disabled = reserved.has(seat);
+      button.setAttribute('aria-pressed', selectedSeats.has(seat));
+      button.setAttribute('aria-label', `${seat} 座${button.disabled ? '，已预约' : ''}`);
+    }
+    const available = seats.length - reserved.size;
+    seatStatus.classList.toggle('error', Boolean(message));
+    seatStatus.textContent = message || (pickup.value
+      ? available ? `${available} 个座位可订 · 已选 ${selectedSeats.size} 个` : '该时段已满，请更换时段。'
+      : '先选择堂食时段，再选择座位。');
   }
 
   function stepper(index, area) {
@@ -160,7 +237,10 @@
     const code = document.createElement('b');
     code.textContent = order.code;
     const choice = document.createElement('p');
-    choice.textContent = `${order.slot} · 一楼预订取餐窗口`;
+    const date = order.date ? `${order.date} · ` : '';
+    const method = order.mode === 'dine-in' && Array.isArray(order.seats)
+      ? `堂食 · 座位 ${order.seats.join('、')}` : '打包 · 一楼预订取餐窗口';
+    choice.textContent = `${date}${order.slot} · ${method}`;
     const items = document.createElement('small');
     const names = dishes.flatMap((dish, index) => order.quantity[index] > 0 ? [`${dish.name} × ${order.quantity[index]}`] : []);
     items.textContent = `${names.join('、')} · ${money(order.total)}`;
@@ -177,28 +257,70 @@
   });
   get('dishes').addEventListener('click', updateQuantity);
   get('cart-lines').addEventListener('click', updateQuantity);
-  pickup.addEventListener('change', save);
-  get('checkout').addEventListener('submit', event => {
-    event.preventDefault();
+  get('checkout').addEventListener('change', () => {
+    selectedSeats.clear();
+    save();
+    renderBooking();
+  });
+  seatGrid.addEventListener('click', event => {
+    const button = event.target.closest('button[data-seat]');
+    if (!button || button.disabled) return;
+    const { seat } = button.dataset;
+    if (!selectedSeats.delete(seat)) selectedSeats.add(seat);
+    save();
+    renderBooking();
+  });
+  window.addEventListener('storage', event => {
+    if (event.key !== key) return;
+    orders = readOrders(readSaved(key)?.orders);
+    renderBooking();
+  });
+
+  function placeOrder() {
     if (!cartCount() || !pickup.value) return;
+    updateSavedOrders();
+    if (dineIn.checked) {
+      const reserved = reservedSeats();
+      const conflict = [...selectedSeats].some(seat => reserved.has(seat));
+      if (conflict || !selectedSeats.size) {
+        renderBooking(conflict ? '部分座位已被预约，请重新确认座位。' : '请至少选择一个堂食座位。');
+        (seatGrid.querySelector('button:enabled') || pickup).focus();
+        return;
+      }
+    }
     const nextNumber = Math.max(1000, ...orders.map(order => Number(order.code.slice(3)))) + 1;
-    const order = { code:`FD-${nextNumber}`, slot:pickup.value, total:cartTotal(), quantity:[...quantity] };
+    const order = {
+      code:`FD-${nextNumber}`, date:bookingDate.value, slot:pickup.value,
+      mode:dineIn.checked ? 'dine-in' : 'takeaway', seats:[...selectedSeats].sort(),
+      total:cartTotal(), quantity:[...quantity]
+    };
     orders.unshift(order);
     quantity = dishes.map(() => 0);
     pickup.value = '';
-    save();
+    selectedSeats.clear();
+    save(true);
     renderMenu();
     renderCart();
+    renderBooking();
     get('dialog-title').textContent = '演示预订成功';
     const receipt = renderOrder(order);
     receipt.firstElementChild.className = 'order-code';
     get('order-details').replaceChildren('你的演示取餐号', receipt);
     get('order-dialog').showModal();
+  }
+  get('checkout').addEventListener('submit', event => {
+    event.preventDefault();
+    if (navigator.locks) {
+      void navigator.locks.request(`${key}-checkout`, placeOrder);
+    } else {
+      placeOrder();
+    }
   });
   get('order-dialog').addEventListener('close', () => {
     if (get('dialog-title').textContent === '演示预订成功') get('show-orders').focus({ preventScroll:true });
   });
   get('show-orders').addEventListener('click', () => {
+    updateSavedOrders();
     get('dialog-title').textContent = '我的订单';
     get('order-details').replaceChildren(...(orders.length ? orders.map(renderOrder) : ['还没有预订单。']));
     get('order-dialog').showModal();
@@ -206,6 +328,7 @@
 
   renderMenu();
   renderCart();
+  renderBooking();
 </script>
 </body>
 </html>
